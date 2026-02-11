@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.idea/
+venv/
+*.pdf
+gcp_credentials.json

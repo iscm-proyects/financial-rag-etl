@@ -5,3 +5,4 @@ __pycache__/
 venv/
 *.pdf
 gcp_credentials.json
+docs/build/
